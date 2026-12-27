@@ -1,0 +1,17 @@
+:root{color-scheme:dark;--rose:#ffb296;--gold:#ffda86;--mint:#90edce}
+*{box-sizing:border-box}
+body{margin:0;background:#171326;color:#fff0db;font:16px/1.76 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","PingFang TC",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+:lang(zh-Hant){word-break:normal}
+main{width:min(94%,740px);margin:auto;padding:0 8px 42px}
+nav,footer{display:flex;align-items:center;gap:18px;flex-wrap:wrap;min-height:70px;font-size:.91rem}
+nav b{margin-right:auto;color:var(--gold)}
+a{color:var(--mint);text-underline-offset:.26em}
+img{display:block;width:100%;height:auto;border-radius:14px;image-rendering:pixelated}
+section{scroll-margin:14px;margin:34px 0 0;border-bottom:1px solid #62405c;padding-bottom:36px}
+h1,h2,p{margin:0}h1{font-size:clamp(1.65rem,5vw,2.15rem);line-height:1.28;color:var(--gold);letter-spacing:-.04em;margin:.28em 0 .6em}
+h2{font-size:1.13rem;margin:1.4em 0 .25em;color:var(--rose);line-height:1.5}
+small,footer{color:#debacb}small{letter-spacing:.065em;font-weight:650}
+aside{border-radius:14px;padding:18px 20px;margin:26px 0;background:#342139;border:1px solid #804a57;scroll-margin-top:18px}
+aside h2{margin:0 0 5px}
+aside a{display:inline-block;margin-top:10px}p+p{margin-top:10px}footer a{margin-left:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
