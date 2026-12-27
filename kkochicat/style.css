@@ -15,3 +15,4 @@ aside{border-radius:14px;padding:18px 20px;margin:26px 0;background:#342139;bord
 aside h2{margin:0 0 5px}
 aside a{display:inline-block;margin-top:10px}p+p{margin-top:10px}footer a{margin-left:auto}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.rating{display:flex;align-items:center;gap:15px;margin:1.5rem 0;font-size:.95rem}.rating img{width:64px;height:auto;border-radius:0;flex-shrink:0}
