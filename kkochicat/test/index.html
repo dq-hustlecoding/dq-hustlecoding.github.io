@@ -5,10 +5,14 @@
 <meta name="description" content="한국·대만 Android 비공개 테스트 신청｜台灣、韓國 Android 封閉測試報名">
 <meta property="og:image" content="https://dq-hustlecoding.github.io/kkochicat/stall.png">
 <link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="order.css">
+<script defer src="order.js"></script>
 <style>
 main{width:min(95%,885px)}
+nav a[aria-current]{color:var(--gold);font-weight:bold;text-decoration:none}
 nav b{color:var(--gold)}nav{min-height:55px}nav a{font-size:15px}
-section{margin:clamp(14px,4vw,34px) 0 10px;display:grid;grid-template-columns:minmax(0,1fr) 30%;align-items:start;gap:clamp(16px,4vw,40px)}
+section[hidden]{display:none}
+section{scroll-margin-top:110vh;margin:clamp(14px,4vw,34px) 0 10px;display:grid;grid-template-columns:minmax(0,1fr) 30%;align-items:start;gap:clamp(16px,4vw,40px)}
 h1{font-size:clamp(1.85rem,4vw,2.6rem);margin:.28em 0}
 h2{margin-top:1.1em}
 main .stall{width:100%;margin:0;display:block;border-radius:12px}
@@ -19,13 +23,13 @@ ol{padding-left:1.45em;margin:.4em 0 1em}li{margin:.37em 0}li::marker{color:var(
 .note{font-size:.9rem;color:#dec7dc}footer{font-size:14px}
 @media(max-width:620px){section{grid-template-columns:1fr}.phone{max-width:220px;justify-self:center}main{padding:0 9px}nav{gap:12px}.cta{text-align:center;width:100%;padding:12px 4px}}
 </style></head>
-<body><main><nav><b>꼬치냥 · 串燒喵</b><a href="#ko">한국어</a><a href="#tw" lang="zh-Hant">繁體中文</a></nav>
+<body><main><nav><b>꼬치냥 · 串燒喵</b><a href="#ko" lang="ko">한국어</a><a href="#tw" lang="zh-Hant">繁體中文</a></nav>
 <img class="stall" src="../stall.png" alt="꼬치를 든 밤시장 주인 고양이 · 拿著串燒的貓咪老闆">
 <section id="ko"><div>
 <div class="tag">GOOGLE PLAY　 /　 비공개 테스트 사전 모집</div>
 <h1>첫날 목표는 57냥.<br>몇 번 만에 구울 수 있을까요?</h1>
 <p>소시지, 옥수수, 새우를 쭉 이으면 첫 꼬치가 완성돼요. 한 번에 아홉 칸을 이어 손님 셋의 주문을 받아 보세요.</p>
-<a class="cta" href="https://forms.gle/iga3rDaW1Bi6HCg86">꼬치냥 테스터 신청하기 ↗</a>
+<div class="actions"><button class="try" type="button" aria-haspopup="dialog" hidden>설치 없이 첫 주문 체험</button><a class="cta" href="https://forms.gle/iga3rDaW1Bi6HCg86">꼬치냥 테스터 신청하기 ↗</a></div>
 <p class="note">한국·대만 Google Play를 이용하는 성인 대상 · Android 8.0 이상과 최신 WebView 필요 · 무료, 자율 참여</p>
 <h2>어떻게 참여하나요?</h2>
 <ol><li>휴대폰의 Google Play 계정으로 신청해 주세요. 테스트가 열리면 그 주소로 링크를 보내 드려요.</li><li>메일에서 링크를 열고 테스트 참여를 누른 뒤 Google Play에서 설치해 주세요. 이때부터 14일 연속으로 참여 상태를 유지할 수 있는 분을 찾고 있어요.</li><li>기간 중 여러 번 플레이해 보고 첫 주문에서 헷갈렸던 점, 이어하기나 터치 문제를 <a href="mailto:dq.data.world@gmail.com?subject=KkochiCat%20Android%20KR">메일</a> 또는 Play 비공개 의견으로 알려 주세요.</li></ol>
@@ -35,12 +39,36 @@ ol{padding-left:1.45em;margin:.4em 0 1em}li{margin:.37em 0}li::marker{color:var(
 <div class="tag">GOOGLE PLAY　 /　 封閉測試招募中</div>
 <h1>第一晚要賺 57 兩，<br>你能烤幾次就達標？</h1>
 <p>連起香腸、玉米和鮮蝦，第一串就上桌了！再試著一口氣連九格，同時完成三位客人的訂單。</p>
-<a class="cta" href="https://forms.gle/iga3rDaW1Bi6HCg86">報名串燒喵封閉測試 ↗</a>
+<div class="actions"><button class="try" type="button" aria-haspopup="dialog" hidden>免安裝試做第一串</button><a class="cta" href="https://forms.gle/iga3rDaW1Bi6HCg86">報名串燒喵封閉測試 ↗</a></div>
 <p class="note">限使用台灣或韓國 Google Play 的成年玩家。需 Android 8.0 以上和最新版 WebView，免費自由參加。</p>
 <h2>如何參加？</h2>
 <ol><li>請用手機上的 Google Play 帳號報名。測試開放後，我們會將連結寄到這個信箱。</li><li>開啟信中的連結，點選加入測試，再從 Google Play 安裝。希望你能從那天開始連續保留測試資格 14 天。</li><li>期間請多玩幾次。第一張訂單是否容易上手？進度有儲存嗎？歡迎<a href="mailto:dq.data.world@gmail.com?subject=KkochiCat%20Android%20TW">來信</a>或透過 Google Play 私下提供測試意見。</li></ol>
 <p class="note">無須評分、點擊廣告或付費，可隨時退出。信箱和同意回覆僅用於報名和通知，測試結束後 30 天內會刪除。<a href="../privacy/#tw">隱私權政策</a></p>
 </div><img class="phone" src="tw.webp" alt="串燒喵 Android 版的香菇訂單與連線提示"></section>
 <footer>© 2026 Gyumin Choi　<a href="../">고객 지원 · 客服</a></footer></main>
-<script>if (!location.hash && /^zh/i.test(navigator.language)) location.replace('#tw')</script>
+<script>
+function showLanguage(){
+  const active = location.hash === '#tw' || (!location.hash && /^zh/i.test(navigator.language)) ? 'tw' : 'ko'
+  document.documentElement.lang = active === 'tw' ? 'zh-Hant' : 'ko'
+  for(const section of document.querySelectorAll('main section')){
+    section.hidden = section.id !== active
+    const link = document.querySelector('nav a[href="#'+section.id+'"]')
+    if(section.hidden) link.removeAttribute('aria-current')
+    else link.setAttribute('aria-current','true')
+  }
+}
+showLanguage()
+addEventListener('hashchange', showLanguage)
+</script>
+<dialog id="practice" aria-labelledby="practice-title" aria-describedby="practice-note">
+  <header>
+    <h2 id="practice-title"></h2>
+    <button type="button" id="exit">×</button>
+  </header>
+  <div class="orders"></div>
+  <div class="board" role="group"></div>
+  <div class="tally"><output aria-live="polite"></output><button type="button" id="again"></button></div>
+  <p id="practice-note"></p>
+  <a class="cta"></a>
+</dialog>
 </body></html>
